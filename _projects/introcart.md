@@ -30,6 +30,22 @@ category: maps
 }
 </style>
 
+# Cartographic Design Seminar
+
+<div class="pswp-gallery">
+  <a href="/assets/img/introcart/cmnd_medium.png"
+     class= "wide"
+     data-pswp-width="5000"
+     data-pswp-height="3256"
+     target="_blank">
+    <img src="/assets/img/introcart/cmnd_medium.png" alt="The Coal Mine Next Door" />
+    <span class="pswp-caption-content">
+      <strong>The Coal Mine Next Door</strong><br>
+      Your caption text here: what the map shows, data sources, tools used.
+    </span>
+  </a>
+</div>
+
 # Intro to Cartography
 <br>
 
@@ -88,19 +104,3 @@ Intended to pair with the book [El Sol de Texas](https://artepublicopress.com/pr
 
 <br>
 
-
-# Cartographic Design Seminar
-
-<div class="pswp-gallery">
-  <a href="/assets/img/introcart/cmnd_medium.png"
-     class= "wide"
-     data-pswp-width="5000"
-     data-pswp-height="3256"
-     target="_blank">
-    <img src="/assets/img/introcart/cmnd_medium.png" alt="The Coal Mine Next Door" />
-    <span class="pswp-caption-content">
-      <strong>The Coal Mine Next Door</strong><br>
-      Your caption text here: what the map shows, data sources, tools used.
-    </span>
-  </a>
-</div>
