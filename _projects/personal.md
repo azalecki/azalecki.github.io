@@ -11,16 +11,13 @@ category: maps
 
 <style>
 .pswp-gallery {
-  column-count: 2;   /* as many ~260px columns as fit: 3 on desktop, 2 on tablet, 1 on phone */
-  column-gap: 15px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 15px;
 }
 .pswp-gallery a {
-.pswp-gallery a.wide {
-  column-span: all;
-}
   display: block;
-  margin-bottom: 15px;
-  break-inside: avoid;   /* keeps each image from splitting across columns */
+  width: 100%;
 }
 .pswp-gallery img {
   width: 100%;
