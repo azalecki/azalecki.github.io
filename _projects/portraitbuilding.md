@@ -446,20 +446,25 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut vitae leo in velit p
       <strong>Changes of the eastern wall over time</strong>
     </span>
     </a>
+</div>
+<br>
 
+## Present 
+Unfortunately, during my site visit I was unable to go into the building as it has been closed since the onset of the Covid-19 pandemic. 
+
+<div class="pswp-gallery">
   <a href="/assets/img/buildings/closed_sign.jpg"
      data-pswp-width="720" data-pswp-height="960" data-cropped="true"
      target="_blank">
     <img src="/assets/img/buildings/closed_sign.jpg" alt="Description of image 4" />
     <span class="pswp-caption-content">
-      <strong>A bird's home</strong>
+      <strong>Closed Sign</strong>
     </span>
   </a>
 </div>
 <br>
 
-## Present 
-Unfortunately, during my site visit I was unable to go into the building as it has been closed since the onset of the Covid-19 pandemic. That was 2022. As of 2026, when I revisted this project, the Benning Potters North store is still closed!
+That was 2022. As of 2026, when I revisted this project, the Benning Potters North store is still closed!
 
 After some investigation online, I found that the building's continued closure has prompted [news articles](https://www.wcax.com/2025/03/27/bennington-potters-flagship-stores-remain-locked-5-years-after-pandemic/) and online discussions on forums like Facebook and Reddit questioning why. There has been no update to the signage on the door or any sign of Bennington Potter's opening its doors anytime soon. 
 
