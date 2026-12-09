@@ -6,26 +6,27 @@ importance: 1
 category: maps
 ---
 
-<img
-  src="{{ '/assets/img/burlington/Burlington_medium.png' | relative_url }}"
-  alt="Map of Burlington, Vermont"
-  style="display: block; width: 100%; height: auto;"
->
+<div class="row justify-content-sm-center">
+  <div class="col-sm-8 mt-3 mt-md-0">
+    {% include figure.liquid path="/assets/img/burlington/Burlington_medium.png" title="example image" class="img-fluid rounded z-depth-1" %}
+  </div>
+</div>
 
-<img
-  src="{{ '/assets/img/forestpreserves/ForestPreservesoftheFarNorthwestSide.png' | relative_url }}"
-  alt="Map of forest preserves on the Far Northwest Side"
-  style="display: block; width: 100%; height: auto;"
->
+<div class="row justify-content-sm-center">
+  <div class="col-sm-8 mt-3 mt-md-0">
+    {% include figure.liquid path="/assets/img/forestpreserves/ForestPreservesoftheFarNorthwestSide.png" title="example image" class="img-fluid rounded z-depth-1" %}
+  </div>
+</div>
 
-<img
-  src="{{ '/assets/img/southhero/southhero_medium.png' | relative_url }}"
-  alt="Map of South Hero Island, Vermont"
-  style="display: block; width: 100%; height: auto;"
->
+<div class="row justify-content-sm-center">
+  <div class="col-sm-8 mt-3 mt-md-0">
+    {% include figure.liquid path="/assets/img/southhero/southhero_medium.png" title="example image" class="img-fluid rounded z-depth-1" %}
+  </div>
+</div>
 
-<img
-  src="{{ '/assets/img/vtform/vturbanforms.png' | relative_url }}"
-  alt="Map showing urban forms in Vermont"
-  style="display: block; width: 100%; height: auto;"
->
+<div class="row justify-content-sm-center">
+  <div class="col-sm-8 mt-3 mt-md-0">
+    {% include figure.liquid path="/assets/img/vtform/vturbanforms.png" title="example image" class="img-fluid rounded z-depth-1" %}
+  </div>
+</div>
+
