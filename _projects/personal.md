@@ -54,10 +54,10 @@ category: maps
 
 <div class="pswp-gallery">
 
-  <a href="/assets/img/forestpreserves/ForestPreservesoftheFarNorthwestSide.png"
+  <a href="/assets/img/forestpreserves/ForestPreservesoftheFarNorthwestSide_medium.png"
      data-pswp-width="2120" data-pswp-height="3000" data-cropped="true"
      target="_blank">
-    <img src="/assets/img/forestpreserves/ForestPreservesoftheFarNorthwestSide.png" alt="Description of image 4" />
+    <img src="/assets/img/forestpreserves/ForestPreservesoftheFarNorthwestSide_medium.png" alt="Description of image 4" />
     <span class="pswp-caption-content">
       <strong>Image 4 title</strong><br>Caption text here.
     </span>
